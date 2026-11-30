@@ -115,4 +115,4 @@ Most small-to-medium cleanups start at **$25–$40**. Larger or multi-file proje
 Send a sample file (remove sensitive data) or a short description of the task.
 I'll reply within 24 hours with what I'll fix and the exact price.
 
-📧 tungstencube02@gmail.com
+📧 connor.businesssolutions@gmail.com
